@@ -1,0 +1,17 @@
+[
+  { "id": "cs", "name": "Computer Science", "college": "Engineering" },
+  { "id": "cpe", "name": "Computer Engineering", "college": "Engineering" },
+  { "id": "ee", "name": "Electrical Engineering", "college": "Engineering" },
+  { "id": "me", "name": "Mechanical Engineering", "college": "Engineering" },
+  { "id": "ce", "name": "Civil Engineering", "college": "Engineering" },
+  { "id": "bio", "name": "Biology", "college": "Science & Math" },
+  { "id": "math", "name": "Mathematics", "college": "Science & Math" },
+  { "id": "chem", "name": "Chemistry", "college": "Science & Math" },
+  { "id": "bus", "name": "Business Administration", "college": "Business" },
+  { "id": "arch", "name": "Architecture", "college": "Architecture & Environmental Design" },
+  { "id": "engl", "name": "English", "college": "Liberal Arts" },
+  { "id": "psyc", "name": "Psychology", "college": "Liberal Arts" },
+  { "id": "pols", "name": "Political Science", "college": "Liberal Arts" },
+  { "id": "ag", "name": "Agricultural Science", "college": "Agriculture, Food & Environmental Sciences" },
+  { "id": "fsn", "name": "Food Science & Nutrition", "college": "Agriculture, Food & Environmental Sciences" }
+]

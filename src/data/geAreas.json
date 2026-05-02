@@ -1,0 +1,149 @@
+[
+  {
+    "id": "a1",
+    "name": "A1 — Written Communication → 1A",
+    "quarterUnits": 4,
+    "semesterUnits": 3,
+    "quarterDescription": "Written communication (e.g. ENGL 134)",
+    "semesterDescription": "Area 1A — Written Communication (3 units)"
+  },
+  {
+    "id": "a2",
+    "name": "A2 — Oral Communication → 1C",
+    "quarterUnits": 4,
+    "semesterUnits": 3,
+    "quarterDescription": "Oral communication (e.g. COMS 101)",
+    "semesterDescription": "Area 1C — Oral Communication (3 units)"
+  },
+  {
+    "id": "a3",
+    "name": "A3 — Critical Thinking → 1B",
+    "quarterUnits": 4,
+    "semesterUnits": 3,
+    "quarterDescription": "Critical thinking (e.g. PHIL 126)",
+    "semesterDescription": "Area 1B — Critical Thinking (3 units)"
+  },
+  {
+    "id": "b4",
+    "name": "B4 — Mathematics/Quantitative Reasoning → Area 2",
+    "quarterUnits": 4,
+    "semesterUnits": 3,
+    "quarterDescription": "Math/stats (e.g. MATH 141 or higher)",
+    "semesterDescription": "Area 2 — Mathematics & Quantitative Reasoning (3 units)"
+  },
+  {
+    "id": "b1",
+    "name": "B1 — Physical Science → Area 5A",
+    "quarterUnits": 4,
+    "semesterUnits": 3,
+    "quarterDescription": "Physical science (e.g. CHEM 110, PHYS 121)",
+    "semesterDescription": "Area 5A — Physical Science (3 units)"
+  },
+  {
+    "id": "b2",
+    "name": "B2 — Life Science → Area 5B",
+    "quarterUnits": 4,
+    "semesterUnits": 3,
+    "quarterDescription": "Life science (e.g. BIO 111)",
+    "semesterDescription": "Area 5B — Life Sciences (3 units)"
+  },
+  {
+    "id": "b3",
+    "name": "B3 — Laboratory Activity → Area 5C",
+    "quarterUnits": 1,
+    "semesterUnits": 1,
+    "quarterDescription": "Lab component of B1 or B2 (1 unit)",
+    "semesterDescription": "Area 5C — Laboratory (1 unit; may be embedded in a 4-unit 5A or 5B course)"
+  },
+  {
+    "id": "b-ud",
+    "name": "Upper-Division B → Upper-Division 2/5",
+    "quarterUnits": 4,
+    "semesterUnits": 3,
+    "quarterDescription": "Upper-division science or math elective",
+    "semesterDescription": "Upper-Division Area 2 or 5 (one course required)"
+  },
+  {
+    "id": "c1",
+    "name": "C1 — Arts → Area 3A",
+    "quarterUnits": 4,
+    "semesterUnits": 3,
+    "quarterDescription": "Arts elective (e.g. ART, MU, THEA)",
+    "semesterDescription": "Area 3A — Arts (3 units; no prefix requirement)"
+  },
+  {
+    "id": "c2",
+    "name": "C2 — Humanities → Area 3B",
+    "quarterUnits": 4,
+    "semesterUnits": 3,
+    "quarterDescription": "Humanities elective (e.g. ENGL, HIST, PHIL)",
+    "semesterDescription": "Area 3B — Humanities (3 units; no prefix requirement)"
+  },
+  {
+    "id": "c3",
+    "name": "C3 — Arts or Humanities Elective",
+    "quarterUnits": 4,
+    "semesterUnits": null,
+    "quarterDescription": "Third lower-division arts or humanities course (different prefix required)",
+    "semesterDescription": "Removed — only two lower-division Area 3 courses required in GE 2026",
+    "isRemoved": true
+  },
+  {
+    "id": "c4",
+    "name": "C4 — Upper-Division Arts & Humanities → Upper-Division 3",
+    "quarterUnits": 4,
+    "semesterUnits": 3,
+    "quarterDescription": "Upper-division arts or humanities elective",
+    "semesterDescription": "Upper-Division Area 3 — one upper-division arts or humanities course"
+  },
+  {
+    "id": "d1",
+    "name": "D1 — American Institutions → Area 4A",
+    "quarterUnits": 4,
+    "semesterUnits": 3,
+    "quarterDescription": "American institutions (e.g. HIST 217, POLS 111)",
+    "semesterDescription": "Area 4A — American Institutions (3 units)"
+  },
+  {
+    "id": "d2",
+    "name": "D2 — Political Economy → Area 4B",
+    "quarterUnits": 4,
+    "semesterUnits": 3,
+    "quarterDescription": "Political economy (e.g. ECON 201, POLS 212)",
+    "semesterDescription": "Area 4B — Social Sciences (3 units)"
+  },
+  {
+    "id": "d-ud",
+    "name": "Upper-Division D → Upper-Division 4",
+    "quarterUnits": 4,
+    "semesterUnits": 3,
+    "quarterDescription": "Upper-division social science elective",
+    "semesterDescription": "Upper-Division Area 4 (one upper-division social science course)"
+  },
+  {
+    "id": "e",
+    "name": "E — Lifelong Learning & Self-Development",
+    "quarterUnits": 3,
+    "semesterUnits": null,
+    "quarterDescription": "Lifelong learning/self-development (e.g. KINE 100). Complete by Summer 2026 — no Area E courses offered after Fall 2026.",
+    "semesterDescription": "Discontinued in GE 2026. Previously completed Area E counts as free elective units.",
+    "isRemoved": true
+  },
+  {
+    "id": "f",
+    "name": "F — Ethnic Studies → Area 6",
+    "quarterUnits": 4,
+    "semesterUnits": 3,
+    "quarterDescription": "Ethnic studies elective",
+    "semesterDescription": "Area 6 — Ethnic Studies (3 units, required for all students)"
+  },
+  {
+    "id": "ge-electives",
+    "name": "GE Electives (Areas B, C, D)",
+    "quarterUnits": 8,
+    "semesterUnits": null,
+    "quarterDescription": "8 units from at least two of Areas B, C, D (standard template only)",
+    "semesterDescription": "Removed — GE Electives are not required on GE 2026 pattern",
+    "isRemoved": true
+  }
+]

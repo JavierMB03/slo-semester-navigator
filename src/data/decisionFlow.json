@@ -1,0 +1,95 @@
+{
+  "steps": [
+    {
+      "id": "start",
+      "question": "What best describes your situation?",
+      "options": [
+        { "label": "Incoming Freshman (Fall 2026)", "nextStepId": null, "recommendationId": "freshman" },
+        { "label": "Continuing Student (enrolled before Fall 2026)", "nextStepId": "continuing-1", "recommendationId": null },
+        { "label": "Transfer Student", "nextStepId": "transfer-1", "recommendationId": null }
+      ]
+    },
+    {
+      "id": "continuing-1",
+      "question": "How many units have you completed?",
+      "options": [
+        { "label": "Fewer than 90 units", "nextStepId": "continuing-2", "recommendationId": null },
+        { "label": "90+ units (senior standing)", "nextStepId": null, "recommendationId": "continuing-senior" }
+      ]
+    },
+    {
+      "id": "continuing-2",
+      "question": "Are you on track to graduate by Spring 2026 (last quarter term)?",
+      "options": [
+        { "label": "Yes, I can finish by Spring 2026", "nextStepId": null, "recommendationId": "finish-quarters" },
+        { "label": "No, I'll still be enrolled in Fall 2026", "nextStepId": "continuing-3", "recommendationId": null }
+      ]
+    },
+    {
+      "id": "continuing-3",
+      "question": "Have you completed most of your major requirements?",
+      "options": [
+        { "label": "Yes, mostly done with major courses", "nextStepId": null, "recommendationId": "quarter-catalog" },
+        { "label": "No, still have many major courses left", "nextStepId": null, "recommendationId": "consult-advisor" }
+      ]
+    },
+    {
+      "id": "transfer-1",
+      "question": "When are you starting at Cal Poly?",
+      "options": [
+        { "label": "Fall 2026 or later", "nextStepId": null, "recommendationId": "transfer-semester" },
+        { "label": "Before Fall 2026 (already enrolled)", "nextStepId": "continuing-1", "recommendationId": null }
+      ]
+    }
+  ],
+  "recommendations": [
+    {
+      "id": "freshman",
+      "title": "Follow the Semester Catalog",
+      "description": "As an incoming freshman in Fall 2026, you'll automatically be on the semester system. Follow the new GE 2026 requirements and semester course numbering.",
+      "action": "View GE 2026 Requirements",
+      "actionUrl": "https://registrar.calpoly.edu/GE_2026",
+      "type": "semester"
+    },
+    {
+      "id": "continuing-senior",
+      "title": "Stay on Quarter Catalog — Finish Strong",
+      "description": "With senior standing, you're likely best served completing your degree under the quarter catalog. Work with your advisor to map out your final quarters.",
+      "action": "View Semester Conversion FAQ",
+      "actionUrl": "https://semesters.calpoly.edu/frequently-asked-questions",
+      "type": "quarter"
+    },
+    {
+      "id": "finish-quarters",
+      "title": "Finish Under the Quarter System",
+      "description": "If you can graduate by Spring 2026, stick with the quarter catalog. No conversion needed — just complete your current plan.",
+      "action": "Check Your Degree Progress",
+      "actionUrl": "https://catalog.calpoly.edu/",
+      "type": "quarter"
+    },
+    {
+      "id": "quarter-catalog",
+      "title": "Likely Stay on Quarter Catalog",
+      "description": "Students who have completed most major requirements often benefit from staying on the quarter catalog. Your completed coursework maps more cleanly.",
+      "action": "Learn About the Conversion",
+      "actionUrl": "https://semesters.calpoly.edu/",
+      "type": "quarter"
+    },
+    {
+      "id": "consult-advisor",
+      "title": "Consult Your Academic Advisor",
+      "description": "Your situation is complex. An academic advisor can review your specific coursework and help you decide whether switching to the semester catalog benefits you.",
+      "action": "Find Your College Advising Page",
+      "actionUrl": "https://semesters.calpoly.edu/",
+      "type": "consult"
+    },
+    {
+      "id": "transfer-semester",
+      "title": "Follow the Semester Catalog",
+      "description": "Transfer students starting Fall 2026 or later will be on the semester system. Your transfer credits will be evaluated under semester equivalencies.",
+      "action": "View Transfer Information",
+      "actionUrl": "https://semesters.calpoly.edu/",
+      "type": "semester"
+    }
+  ]
+}

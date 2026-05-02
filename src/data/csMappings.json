@@ -1,0 +1,73 @@
+[
+  {
+    "id": "cs101",
+    "mappingType": "direct",
+    "quarterCourses": [{ "code": "CSC 101", "name": "Fundamentals of Computer Science I", "units": 4 }],
+    "semesterCourse": { "code": "CSC 1010", "name": "Intro to Computer Science I", "units": 3 },
+    "notes": "Direct equivalent with minor restructuring"
+  },
+  {
+    "id": "cs102",
+    "mappingType": "direct",
+    "quarterCourses": [{ "code": "CSC 102", "name": "Fundamentals of Computer Science II", "units": 4 }],
+    "semesterCourse": { "code": "CSC 1020", "name": "Intro to Computer Science II", "units": 3 }
+  },
+  {
+    "id": "cs103",
+    "mappingType": "direct",
+    "quarterCourses": [{ "code": "CSC 103", "name": "Fundamentals of Computer Science III", "units": 4 }],
+    "semesterCourse": { "code": "CSC 2010", "name": "Data Structures", "units": 3 }
+  },
+  {
+    "id": "cs225",
+    "mappingType": "combined",
+    "quarterCourses": [
+      { "code": "CSC 225", "name": "Introduction to Computer Organization", "units": 4 },
+      { "code": "CSC 315", "name": "Computer Architecture", "units": 4 }
+    ],
+    "semesterCourse": { "code": "CSC 2300", "name": "Computer Organization & Architecture", "units": 4 },
+    "notes": "Two quarter courses combined into one semester course"
+  },
+  {
+    "id": "cs357",
+    "mappingType": "direct",
+    "quarterCourses": [{ "code": "CSC 357", "name": "Systems Programming", "units": 4 }],
+    "semesterCourse": { "code": "CSC 3600", "name": "Systems Programming", "units": 3 }
+  },
+  {
+    "id": "cs430",
+    "mappingType": "new",
+    "quarterCourses": [],
+    "semesterCourse": { "code": "CSC 4800", "name": "Machine Learning Fundamentals", "units": 3 },
+    "notes": "New semester-only course with no quarter equivalent"
+  },
+  {
+    "id": "cs422",
+    "mappingType": "discontinued",
+    "quarterCourses": [{ "code": "CSC 422", "name": "Parallel Computing", "units": 4 }],
+    "semesterCourse": null,
+    "notes": "Content absorbed into other courses"
+  },
+  {
+    "id": "cs349",
+    "mappingType": "direct",
+    "quarterCourses": [{ "code": "CSC 349", "name": "Design and Analysis of Algorithms", "units": 4 }],
+    "semesterCourse": { "code": "CSC 3500", "name": "Algorithms", "units": 3 }
+  },
+  {
+    "id": "cs453",
+    "mappingType": "direct",
+    "quarterCourses": [{ "code": "CSC 453", "name": "Theory of Computation", "units": 4 }],
+    "semesterCourse": { "code": "CSC 4500", "name": "Theory of Computation", "units": 3 }
+  },
+  {
+    "id": "cs484",
+    "mappingType": "combined",
+    "quarterCourses": [
+      { "code": "CSC 484", "name": "Human-Computer Interaction", "units": 4 },
+      { "code": "CSC 486", "name": "Human-Robot Interaction", "units": 4 }
+    ],
+    "semesterCourse": { "code": "CSC 4840", "name": "Human-Computer Interaction", "units": 4 },
+    "notes": "HCI courses merged"
+  }
+]
