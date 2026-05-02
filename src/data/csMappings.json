@@ -1,73 +1,231 @@
 [
   {
-    "id": "cs101",
+    "id": "csc101",
     "mappingType": "direct",
     "quarterCourses": [{ "code": "CSC 101", "name": "Fundamentals of Computer Science I", "units": 4 }],
-    "semesterCourse": { "code": "CSC 1010", "name": "Intro to Computer Science I", "units": 3 },
-    "notes": "Direct equivalent with minor restructuring"
+    "semesterCourse": { "code": "CSC 1001", "name": "Fundamentals of Computer Science", "units": 3 },
+    "notes": "Formerly CPE/CSC 101. Lab component split into CSC 1001L (1 unit)."
   },
   {
-    "id": "cs102",
+    "id": "csc202",
     "mappingType": "direct",
-    "quarterCourses": [{ "code": "CSC 102", "name": "Fundamentals of Computer Science II", "units": 4 }],
-    "semesterCourse": { "code": "CSC 1020", "name": "Intro to Computer Science II", "units": 3 }
+    "quarterCourses": [{ "code": "CSC 202", "name": "Data Structures", "units": 4 }],
+    "semesterCourse": { "code": "CSC 2001", "name": "Data Structures", "units": 3 },
+    "notes": "Formerly CPE/CSC 202. Lab component split into CSC 2001L (1 unit)."
   },
   {
-    "id": "cs103",
+    "id": "csc203",
     "mappingType": "direct",
-    "quarterCourses": [{ "code": "CSC 103", "name": "Fundamentals of Computer Science III", "units": 4 }],
-    "semesterCourse": { "code": "CSC 2010", "name": "Data Structures", "units": 3 }
+    "quarterCourses": [{ "code": "CSC 203", "name": "Project-Based Object-Oriented Programming", "units": 4 }],
+    "semesterCourse": { "code": "CSC 3001", "name": "Modern Application Development", "units": 4 },
+    "notes": "Formerly CSC 364. Expanded scope to include networking, distributed, and cloud concepts."
   },
   {
-    "id": "cs225",
+    "id": "csc225",
+    "mappingType": "direct",
+    "quarterCourses": [{ "code": "CSC 225", "name": "Introduction to Computer Organization", "units": 4 }],
+    "semesterCourse": { "code": "CPE 2300", "name": "Computer Organization", "units": 4 },
+    "notes": "Crosslisted CPE/CSC. Architecture content now in CPE 2300."
+  },
+  {
+    "id": "csc248",
+    "mappingType": "direct",
+    "quarterCourses": [{ "code": "CSC 248", "name": "Discrete Structures", "units": 4 }],
+    "semesterCourse": { "code": "MATH 2031", "name": "Discrete Mathematics", "units": 4 },
+    "notes": "Discrete structures moved to MATH department under semester system."
+  },
+  {
+    "id": "csc307",
     "mappingType": "combined",
     "quarterCourses": [
-      { "code": "CSC 225", "name": "Introduction to Computer Organization", "units": 4 },
-      { "code": "CSC 315", "name": "Computer Architecture", "units": 4 }
+      { "code": "CSC 307", "name": "Introduction to Software Engineering", "units": 4 },
+      { "code": "CSC 308", "name": "Software Engineering I", "units": 4 }
     ],
-    "semesterCourse": { "code": "CSC 2300", "name": "Computer Organization & Architecture", "units": 4 },
-    "notes": "Two quarter courses combined into one semester course"
+    "semesterCourse": { "code": "CSC 3100", "name": "Software Engineering", "units": 4 },
+    "notes": "Formerly CSC 308. Two quarter courses consolidated into one semester course."
   },
   {
-    "id": "cs357",
-    "mappingType": "direct",
-    "quarterCourses": [{ "code": "CSC 357", "name": "Systems Programming", "units": 4 }],
-    "semesterCourse": { "code": "CSC 3600", "name": "Systems Programming", "units": 3 }
-  },
-  {
-    "id": "cs430",
-    "mappingType": "new",
-    "quarterCourses": [],
-    "semesterCourse": { "code": "CSC 4800", "name": "Machine Learning Fundamentals", "units": 3 },
-    "notes": "New semester-only course with no quarter equivalent"
-  },
-  {
-    "id": "cs422",
+    "id": "csc309",
     "mappingType": "discontinued",
-    "quarterCourses": [{ "code": "CSC 422", "name": "Parallel Computing", "units": 4 }],
+    "quarterCourses": [{ "code": "CSC 309", "name": "Software Engineering II", "units": 4 }],
     "semesterCourse": null,
-    "notes": "Content absorbed into other courses"
+    "notes": "Content absorbed into CSC 3100 (Software Engineering) and CSC 4160 (Capstone I)."
   },
   {
-    "id": "cs349",
+    "id": "csc349",
     "mappingType": "direct",
     "quarterCourses": [{ "code": "CSC 349", "name": "Design and Analysis of Algorithms", "units": 4 }],
-    "semesterCourse": { "code": "CSC 3500", "name": "Algorithms", "units": 3 }
+    "semesterCourse": { "code": "CSC 3449", "name": "Algorithms and Complexity", "units": 4 },
+    "notes": "Formerly CSC 349. Expanded to include complexity analysis and problem reductions."
   },
   {
-    "id": "cs453",
+    "id": "csc357",
     "mappingType": "direct",
-    "quarterCourses": [{ "code": "CSC 453", "name": "Theory of Computation", "units": 4 }],
-    "semesterCourse": { "code": "CSC 4500", "name": "Theory of Computation", "units": 3 }
+    "quarterCourses": [{ "code": "CSC 357", "name": "Systems Programming", "units": 4 }],
+    "semesterCourse": { "code": "CSC 2050", "name": "System Software Mechanics", "units": 3 },
+    "notes": "Replaced CPE/CSC 357. Scope narrowed; OS-level content moved to CSC 4553."
   },
   {
-    "id": "cs484",
+    "id": "csc364",
+    "mappingType": "direct",
+    "quarterCourses": [{ "code": "CSC 364", "name": "Introduction to Computer Networks", "units": 4 }],
+    "semesterCourse": { "code": "CSC 3001", "name": "Modern Application Development", "units": 4 },
+    "notes": "Formerly CSC 364. Networking content integrated into broader application development course."
+  },
+  {
+    "id": "csc365",
+    "mappingType": "direct",
+    "quarterCourses": [{ "code": "CSC 365", "name": "Introduction to Database Systems", "units": 4 }],
+    "semesterCourse": { "code": "CSC 3665", "name": "Introduction to Database Management Systems", "units": 4 },
+    "notes": "Formerly CSC 365. Same core content with updated SQL and application development tools."
+  },
+  {
+    "id": "csc430",
+    "mappingType": "direct",
+    "quarterCourses": [{ "code": "CSC 430", "name": "Programming Languages", "units": 4 }],
+    "semesterCourse": { "code": "CSC 3300", "name": "Programming Languages", "units": 3 },
+    "notes": "Formerly CSC 430. Prerequisite changed to CSC 3449 (was CSC 349)."
+  },
+  {
+    "id": "csc445",
+    "mappingType": "direct",
+    "quarterCourses": [{ "code": "CSC 445", "name": "Theory of Computation", "units": 4 }],
+    "semesterCourse": { "code": "CSC 3445", "name": "Theory of Computation", "units": 3 },
+    "notes": "Formerly CSC 445. Same content: regular languages, context-free languages, Church-Turing thesis."
+  },
+  {
+    "id": "csc453",
+    "mappingType": "direct",
+    "quarterCourses": [{ "code": "CSC 453", "name": "Introduction to Operating Systems", "units": 4 }],
+    "semesterCourse": { "code": "CSC 4553", "name": "Introduction to Operating Systems", "units": 3 },
+    "notes": "Formerly CPE/CSC 453. Crosslisted CPE/CSC. Scheduling, synchronization, virtual memory."
+  },
+  {
+    "id": "csc454",
+    "mappingType": "direct",
+    "quarterCourses": [{ "code": "CSC 454", "name": "Implementation of Operating Systems", "units": 4 }],
+    "semesterCourse": { "code": "CSC 4554", "name": "Implementation of Operating Systems", "units": 4 },
+    "notes": "Formerly CPE/CSC 454. Kernel design, IPC, synchronization, device drivers."
+  },
+  {
+    "id": "csc471",
+    "mappingType": "direct",
+    "quarterCourses": [{ "code": "CSC 471", "name": "Introduction to Computer Graphics", "units": 4 }],
+    "semesterCourse": { "code": "CSC 4710", "name": "Introduction to Computer Graphics", "units": 3 },
+    "notes": "Formerly CPE/CSC 471. Graphics pipeline, transforms, lighting, shading, rendering."
+  },
+  {
+    "id": "csc480",
+    "mappingType": "direct",
+    "quarterCourses": [{ "code": "CSC 480", "name": "Artificial Intelligence", "units": 4 }],
+    "semesterCourse": { "code": "CSC 4880", "name": "Artificial Intelligence", "units": 4 },
+    "notes": "Formerly CSC 480. Same scope: search, knowledge, reasoning, planning, ML, ethics."
+  },
+  {
+    "id": "csc484",
     "mappingType": "combined",
     "quarterCourses": [
-      { "code": "CSC 484", "name": "Human-Computer Interaction", "units": 4 },
+      { "code": "CSC 484", "name": "Human-Computer Interaction Design", "units": 4 },
       { "code": "CSC 486", "name": "Human-Robot Interaction", "units": 4 }
     ],
-    "semesterCourse": { "code": "CSC 4840", "name": "Human-Computer Interaction", "units": 4 },
-    "notes": "HCI courses merged"
+    "semesterCourse": { "code": "CSC 4186", "name": "Human-Computer Interaction", "units": 3 },
+    "notes": "CSC 484 → CSC 4184 (UI/UX Design) and CSC 486 → CSC 4186 (HCI). Two courses split into two separate semester courses."
+  },
+  {
+    "id": "csc491",
+    "mappingType": "combined",
+    "quarterCourses": [
+      { "code": "CSC 491", "name": "Senior Project I", "units": 2 },
+      { "code": "CSC 492", "name": "Senior Project II", "units": 2 }
+    ],
+    "semesterCourse": { "code": "CSC 4460", "name": "Senior Project", "units": 2 },
+    "notes": "Formerly CSC 491. Two-quarter senior project consolidated to one semester course."
+  },
+  {
+    "id": "csc321",
+    "mappingType": "direct",
+    "quarterCourses": [{ "code": "CSC 321", "name": "Introduction to Computer Security", "units": 4 }],
+    "semesterCourse": { "code": "CSC 3201", "name": "Introduction to Computer Security", "units": 3 },
+    "notes": "Formerly CPE/CSC 321. Crosslisted CPE/CSC. Applied cryptography, network security, secure coding."
+  },
+  {
+    "id": "csc402",
+    "mappingType": "combined",
+    "quarterCourses": [
+      { "code": "CSC 402", "name": "Software Engineering Capstone I", "units": 4 },
+      { "code": "CSC 406", "name": "Software Engineering Capstone II", "units": 4 }
+    ],
+    "semesterCourse": { "code": "CSC 4160", "name": "Software Engineering Capstone I", "units": 4 },
+    "notes": "Formerly CSC 402/406. Two-quarter capstone sequence maps to CSC 4160 + CSC 4161 in semesters."
+  },
+  {
+    "id": "csc431",
+    "mappingType": "direct",
+    "quarterCourses": [{ "code": "CSC 431", "name": "Compiler Construction", "units": 4 }],
+    "semesterCourse": { "code": "CSC 4310", "name": "Compiler Construction", "units": 3 },
+    "notes": "Formerly CPE/CSC 431. Crosslisted CPE/CSC. Syntactic analysis, semantics, code generation."
+  },
+  {
+    "id": "csc436",
+    "mappingType": "direct",
+    "quarterCourses": [{ "code": "CSC 436", "name": "Mobile Application Development", "units": 4 }],
+    "semesterCourse": { "code": "CSC 4036", "name": "Mobile Application Development", "units": 3 },
+    "notes": "Formerly CSC 436. Native mobile dev: UI design, concurrency, data persistence, auth."
+  },
+  {
+    "id": "csc437",
+    "mappingType": "direct",
+    "quarterCourses": [{ "code": "CSC 437", "name": "Web Development", "units": 4 }],
+    "semesterCourse": { "code": "CSC 4037", "name": "Web Development", "units": 3 },
+    "notes": "Formerly CSC 437. Client-side and server-side programming, database management, security."
+  },
+  {
+    "id": "csc487",
+    "mappingType": "direct",
+    "quarterCourses": [{ "code": "CSC 487", "name": "Deep Learning", "units": 4 }],
+    "semesterCourse": { "code": "CSC 4667", "name": "Deep Learning", "units": 4 },
+    "notes": "Formerly CSC 487. CNNs, RNNs, Transformers, real-world application emphasis."
+  },
+  {
+    "id": "csc371",
+    "mappingType": "direct",
+    "quarterCourses": [{ "code": "CSC 371", "name": "Game Design and Development", "units": 4 }],
+    "semesterCourse": { "code": "CSC 3710", "name": "Game Design and Development", "units": 4 },
+    "notes": "Formerly CSC 371. Game design, sound, art, controls, industry processes."
+  },
+  {
+    "id": "csc469",
+    "mappingType": "direct",
+    "quarterCourses": [{ "code": "CSC 469", "name": "Distributed Systems", "units": 4 }],
+    "semesterCourse": { "code": "CSC 4669", "name": "Distributed Systems", "units": 4 },
+    "notes": "Formerly CPE/CSC 469. Crosslisted CPE/CSC. Consensus protocols, fault tolerance, replication."
+  },
+  {
+    "id": "csc482",
+    "mappingType": "direct",
+    "quarterCourses": [{ "code": "CSC 482", "name": "Natural Language Processing", "units": 4 }],
+    "semesterCourse": { "code": "CSC 4820", "name": "Natural Language Processing", "units": 4 },
+    "notes": "Formerly CSC 482. Tokenization, POS tagging, NLU, NLG, language models."
+  },
+  {
+    "id": "csc410",
+    "mappingType": "direct",
+    "quarterCourses": [{ "code": "CSC 410", "name": "Software Evaluation", "units": 4 }],
+    "semesterCourse": { "code": "CSC 4100", "name": "Software Evaluation", "units": 4 },
+    "notes": "Formerly CSC 410. Performance measurement, benchmarking, capacity planning."
+  },
+  {
+    "id": "csc448",
+    "mappingType": "direct",
+    "quarterCourses": [{ "code": "CSC 448", "name": "Bioinformatics Algorithms", "units": 4 }],
+    "semesterCourse": { "code": "CSC 4448", "name": "Bioinformatics Algorithms", "units": 4 },
+    "notes": "Formerly CSC 448. Algorithms for molecular biology, sequence analysis, protein structure."
+  },
+  {
+    "id": "csc476",
+    "mappingType": "discontinued",
+    "quarterCourses": [{ "code": "CSC 476", "name": "Real-Time 3D Computer Graphics", "units": 4 }],
+    "semesterCourse": null,
+    "notes": "Formerly CPE/CSC 476. Content now covered in CSC 4760 (Real-Time 3D) as a separate elective."
   }
 ]

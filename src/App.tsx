@@ -19,9 +19,11 @@ function App() {
       <Hero />
       <TabNavigation activeTab={activeTab} onTabChange={setActiveTab} />
       <main className="flex-1 overflow-y-auto">
-        {activeTab === 'course-mapper' && <CourseMapper />}
-        {activeTab === 'ge-comparison' && <GEComparison />}
-        {activeTab === 'decision-helper' && <DecisionHelper />}
+        <div key={activeTab} className="tab-fade">
+          {activeTab === 'course-mapper' && <CourseMapper />}
+          {activeTab === 'ge-comparison' && <GEComparison />}
+          {activeTab === 'decision-helper' && <DecisionHelper />}
+        </div>
       </main>
       <Footer />
     </div>
