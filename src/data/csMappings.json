@@ -227,5 +227,47 @@
     "quarterCourses": [{ "code": "CSC 476", "name": "Real-Time 3D Computer Graphics", "units": 4 }],
     "semesterCourse": null,
     "notes": "Formerly CPE/CSC 476. Content now covered in CSC 4760 (Real-Time 3D) as a separate elective."
+  },
+  {
+    "id": "csc1001L",
+    "mappingType": "new",
+    "quarterCourses": [],
+    "semesterCourse": { "code": "CSC 1001L", "name": "Fundamentals of Computer Science Laboratory", "units": 1 },
+    "notes": "New semester-only lab. The lab was previously embedded in the 4-unit CSC 101; it is now a separate 1-unit concurrent course."
+  },
+  {
+    "id": "csc2001L",
+    "mappingType": "new",
+    "quarterCourses": [],
+    "semesterCourse": { "code": "CSC 2001L", "name": "Data Structures Laboratory", "units": 1 },
+    "notes": "New semester-only lab. The lab was previously embedded in the 4-unit CSC 202; it is now a separate 1-unit concurrent course."
+  },
+  {
+    "id": "csc3662",
+    "mappingType": "new",
+    "quarterCourses": [],
+    "semesterCourse": { "code": "CSC 3662", "name": "Introduction to Non-Relational Database Systems", "units": 2 },
+    "notes": "New semester course with no quarter equivalent. Covers CAP theorem, AP and CP database systems, querying non-relational databases. Half-semester course."
+  },
+  {
+    "id": "csc4191",
+    "mappingType": "new",
+    "quarterCourses": [],
+    "semesterCourse": { "code": "CSC 4191", "name": "Seminars in Software Engineering", "units": 1 },
+    "notes": "New semester seminar series with no quarter equivalent. Technical, societal, and ethical aspects of software engineering. CR/NC grading."
+  },
+  {
+    "id": "csc300",
+    "mappingType": "discontinued",
+    "quarterCourses": [{ "code": "CSC 300", "name": "Professional Responsibilities", "units": 2 }],
+    "semesterCourse": null,
+    "notes": "Discontinued. Ethics content is now a prerequisite via PHIL 323 / PHIL 3323, which is required for many upper-division CSC courses."
+  },
+  {
+    "id": "csc305",
+    "mappingType": "discontinued",
+    "quarterCourses": [{ "code": "CSC 305", "name": "Individual Software Design and Development", "units": 4 }],
+    "semesterCourse": null,
+    "notes": "Discontinued. Content absorbed into CSC 3001 (Modern Application Development) and CSC 3100 (Software Engineering)."
   }
 ]
