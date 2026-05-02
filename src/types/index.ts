@@ -49,11 +49,17 @@ export interface DecisionOption {
   recommendationId: string | null
 }
 
+export interface RecommendationLink {
+  label: string
+  url: string
+}
+
 export interface Recommendation {
   id: string
   title: string
   description: string
   action: string
   actionUrl?: string
+  links?: RecommendationLink[]
   type: 'quarter' | 'semester' | 'consult'
 }

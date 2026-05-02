@@ -4,41 +4,39 @@
       "id": "start",
       "question": "What best describes your situation?",
       "options": [
-        { "label": "Incoming Freshman (Fall 2026)", "nextStepId": null, "recommendationId": "freshman" },
-        { "label": "Continuing Student (enrolled before Fall 2026)", "nextStepId": "continuing-1", "recommendationId": null },
-        { "label": "Transfer Student", "nextStepId": "transfer-1", "recommendationId": null }
+        { "label": "🎓  Incoming Freshman (starting Fall 2026)", "nextStepId": null, "recommendationId": "freshman" },
+        { "label": "📚  Continuing Student (enrolled before Fall 2026)", "nextStepId": "continuing-year", "recommendationId": null },
+        { "label": "🔄  Transfer Student", "nextStepId": "transfer-1", "recommendationId": null }
       ]
     },
     {
-      "id": "continuing-1",
-      "question": "How many units have you completed?",
+      "id": "continuing-year",
+      "question": "What year are you currently in?",
       "options": [
-        { "label": "Fewer than 90 units", "nextStepId": "continuing-2", "recommendationId": null },
-        { "label": "90+ units (senior standing)", "nextStepId": null, "recommendationId": "continuing-senior" }
+        { "label": "1st year (Freshman, 0–44 units)", "nextStepId": null, "recommendationId": "continuing-1st-year" },
+        { "label": "2nd year (Sophomore, 45–89 units)", "nextStepId": "continuing-college", "recommendationId": null },
+        { "label": "3rd year (Junior, 90–134 units)", "nextStepId": null, "recommendationId": "stay-quarter-3rd" },
+        { "label": "4th year or beyond (Senior, 135+ units)", "nextStepId": null, "recommendationId": "stay-quarter-senior" }
       ]
     },
     {
-      "id": "continuing-2",
-      "question": "Are you on track to graduate by Spring 2026 (last quarter term)?",
+      "id": "continuing-college",
+      "question": "Which college are you in?",
       "options": [
-        { "label": "Yes, I can finish by Spring 2026", "nextStepId": null, "recommendationId": "finish-quarters" },
-        { "label": "No, I'll still be enrolled in Fall 2026", "nextStepId": "continuing-3", "recommendationId": null }
-      ]
-    },
-    {
-      "id": "continuing-3",
-      "question": "Have you completed most of your major requirements?",
-      "options": [
-        { "label": "Yes, mostly done with major courses", "nextStepId": null, "recommendationId": "quarter-catalog" },
-        { "label": "No, still have many major courses left", "nextStepId": null, "recommendationId": "consult-advisor" }
+        { "label": "College of Engineering", "nextStepId": null, "recommendationId": "consult-engineering" },
+        { "label": "Bailey College of Science & Math", "nextStepId": null, "recommendationId": "consult-csm" },
+        { "label": "College of Liberal Arts", "nextStepId": null, "recommendationId": "consult-cla" },
+        { "label": "Orfalea College of Business", "nextStepId": null, "recommendationId": "consult-business" },
+        { "label": "College of Agriculture, Food & Environmental Sciences", "nextStepId": null, "recommendationId": "consult-cafes" },
+        { "label": "College of Architecture & Environmental Design", "nextStepId": null, "recommendationId": "consult-caed" }
       ]
     },
     {
       "id": "transfer-1",
       "question": "When are you starting at Cal Poly?",
       "options": [
-        { "label": "Fall 2026 or later", "nextStepId": null, "recommendationId": "transfer-semester" },
-        { "label": "Before Fall 2026 (already enrolled)", "nextStepId": "continuing-1", "recommendationId": null }
+        { "label": "Fall 2026 or later (new transfer)", "nextStepId": null, "recommendationId": "transfer-semester" },
+        { "label": "I'm already enrolled (before Fall 2026)", "nextStepId": "continuing-year", "recommendationId": null }
       ]
     }
   ],
@@ -46,49 +44,117 @@
     {
       "id": "freshman",
       "title": "Follow the Semester Catalog",
-      "description": "As an incoming freshman in Fall 2026, you'll automatically be on the semester system. Follow the new GE 2026 requirements and semester course numbering.",
-      "action": "View GE 2026 Requirements",
+      "description": "All incoming freshmen starting Fall 2026 will be on the semester system automatically. You'll follow GE 2026 requirements and the new semester course numbering from day one — no action needed on your part.",
+      "action": "Explore GE 2026 Requirements",
       "actionUrl": "https://registrar.calpoly.edu/GE_2026",
       "type": "semester"
     },
     {
-      "id": "continuing-senior",
-      "title": "Stay on Quarter Catalog — Finish Strong",
-      "description": "With senior standing, you're likely best served completing your degree under the quarter catalog. Work with your advisor to map out your final quarters.",
+      "id": "continuing-1st-year",
+      "title": "You'll Be Moved to the Semester Catalog",
+      "description": "All first-year students who entered Cal Poly in Fall 2025 will be automatically switched to the 2026-28 semester catalog by the Office of the Registrar — no paperwork required. You'll see this reflected in your Student Center on or after August 17, 2026.",
+      "action": "Read the Official GE 2026 Guide",
+      "actionUrl": "https://registrar.calpoly.edu/GE_2026",
+      "type": "semester"
+    },
+    {
+      "id": "stay-quarter-3rd",
+      "title": "Stay on the Quarter Catalog",
+      "description": "As a 3rd-year student, you've completed a significant portion of your major requirements under the quarter system. Staying on the quarter catalog is typically the best path — your completed coursework maps cleanly and you're closer to graduation than you might think.",
       "action": "View Semester Conversion FAQ",
       "actionUrl": "https://semesters.calpoly.edu/frequently-asked-questions",
       "type": "quarter"
     },
     {
-      "id": "finish-quarters",
-      "title": "Finish Under the Quarter System",
-      "description": "If you can graduate by Spring 2026, stick with the quarter catalog. No conversion needed — just complete your current plan.",
-      "action": "Check Your Degree Progress",
-      "actionUrl": "https://catalog.calpoly.edu/",
+      "id": "stay-quarter-senior",
+      "title": "Stay on the Quarter Catalog — Finish Strong",
+      "description": "With senior standing, staying on the quarter catalog is almost certainly the right move. You're close to the finish line. Work with your advisor to map out your remaining quarters and confirm your graduation timeline.",
+      "action": "Check Your Degree Progress Report",
+      "actionUrl": "https://registrar.calpoly.edu/DegreeProgressReport",
       "type": "quarter"
     },
     {
-      "id": "quarter-catalog",
-      "title": "Likely Stay on Quarter Catalog",
-      "description": "Students who have completed most major requirements often benefit from staying on the quarter catalog. Your completed coursework maps more cleanly.",
-      "action": "Learn About the Conversion",
-      "actionUrl": "https://semesters.calpoly.edu/",
-      "type": "quarter"
+      "id": "consult-engineering",
+      "title": "Consult Your Engineering Advisor",
+      "description": "2nd-year Engineering students are in a nuanced position. The College of Engineering has dedicated semester conversion guidance. Your advisor can review your specific flowchart and help you decide whether switching to the semester catalog benefits your degree progress.",
+      "action": "Engineering Semester Conversion Info",
+      "actionUrl": "https://eadvise.calpoly.edu/semester-conversion-ceng-transition",
+      "links": [
+        { "label": "Engineering Advising Center", "url": "https://eadvise.calpoly.edu/" },
+        { "label": "Semester Conversion — CENG", "url": "https://eadvise.calpoly.edu/semester-conversion-ceng-transition" }
+      ],
+      "type": "consult"
     },
     {
-      "id": "consult-advisor",
-      "title": "Consult Your Academic Advisor",
-      "description": "Your situation is complex. An academic advisor can review your specific coursework and help you decide whether switching to the semester catalog benefits you.",
-      "action": "Find Your College Advising Page",
+      "id": "consult-csm",
+      "title": "Consult Your Bailey CSM Advisor",
+      "description": "2nd-year students in the Bailey College of Science & Math should speak with their advisor. The college has specific guidance on how semester conversion affects science and math degree programs.",
+      "action": "Bailey CSM Semester Conversion",
+      "actionUrl": "https://csmadvising.calpoly.edu/semester-conversion-update",
+      "links": [
+        { "label": "Bailey CSM Advising", "url": "https://csmadvising.calpoly.edu/" },
+        { "label": "CSM Semester Conversion Update", "url": "https://csmadvising.calpoly.edu/semester-conversion-update" }
+      ],
+      "type": "consult"
+    },
+    {
+      "id": "consult-cla",
+      "title": "Consult Your Liberal Arts Advisor",
+      "description": "2nd-year CLA students should connect with their college advisor. The College of Liberal Arts has published specific guidance on navigating the semester conversion for its programs.",
+      "action": "CLA Semester Conversion Guide",
+      "actionUrl": "https://cla.calpoly.edu/navigating-semester-conversion",
+      "links": [
+        { "label": "CLA Advising", "url": "https://cla.calpoly.edu/advising" },
+        { "label": "CLA Navigating Semester Conversion", "url": "https://cla.calpoly.edu/navigating-semester-conversion" }
+      ],
+      "type": "consult"
+    },
+    {
+      "id": "consult-business",
+      "title": "Consult Your Business Advisor",
+      "description": "2nd-year Orfalea College of Business students should speak with their advisor about how the semester conversion affects their specific concentration and degree requirements.",
+      "action": "Official Semester Conversion Info",
       "actionUrl": "https://semesters.calpoly.edu/",
+      "links": [
+        { "label": "Orfalea College of Business Advising", "url": "https://business.calpoly.edu/advising" },
+        { "label": "Semester Conversion Overview", "url": "https://semesters.calpoly.edu/" }
+      ],
+      "type": "consult"
+    },
+    {
+      "id": "consult-cafes",
+      "title": "Consult Your CAFES Advisor",
+      "description": "2nd-year CAFES students should connect with their college advisor to understand how the semester conversion affects their specific agricultural or environmental science program.",
+      "action": "Official Semester Conversion Info",
+      "actionUrl": "https://semesters.calpoly.edu/",
+      "links": [
+        { "label": "CAFES Advising", "url": "https://cafes.calpoly.edu/advising" },
+        { "label": "Semester Conversion Overview", "url": "https://semesters.calpoly.edu/" }
+      ],
+      "type": "consult"
+    },
+    {
+      "id": "consult-caed",
+      "title": "Consult Your Architecture & Design Advisor",
+      "description": "2nd-year CAED students should speak with their advisor. Architecture and design programs have unique studio sequences that require careful planning around the semester transition.",
+      "action": "Official Semester Conversion Info",
+      "actionUrl": "https://semesters.calpoly.edu/",
+      "links": [
+        { "label": "CAED Advising", "url": "https://caed.calpoly.edu/advising" },
+        { "label": "Semester Conversion Overview", "url": "https://semesters.calpoly.edu/" }
+      ],
       "type": "consult"
     },
     {
       "id": "transfer-semester",
       "title": "Follow the Semester Catalog",
-      "description": "Transfer students starting Fall 2026 or later will be on the semester system. Your transfer credits will be evaluated under semester equivalencies.",
-      "action": "View Transfer Information",
-      "actionUrl": "https://semesters.calpoly.edu/",
+      "description": "Transfer students starting Fall 2026 or later will be placed on the semester catalog. Your community college credits will be evaluated under semester equivalencies, which typically aligns well with the new system. Cal Poly will place you on the catalog that provides the most benefit for your degree progress.",
+      "action": "Transfer Student Information",
+      "actionUrl": "https://registrar.calpoly.edu/newly-admitted-transfer-students",
+      "links": [
+        { "label": "Newly Admitted Transfer Students", "url": "https://registrar.calpoly.edu/newly-admitted-transfer-students" },
+        { "label": "GE 2026 Requirements", "url": "https://registrar.calpoly.edu/GE_2026" }
+      ],
       "type": "semester"
     }
   ]
